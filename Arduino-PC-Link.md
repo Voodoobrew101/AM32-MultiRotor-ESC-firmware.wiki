@@ -58,3 +58,4 @@ now you can adjust your settings, change tabs and upload new firmware, or load d
 
 To double check that your settings were applied, close the connection then re-connect and hit M1 again.
 
+![](https://i.ibb.co/52Z3gqT/ESC-Config-Tool.jpg)
