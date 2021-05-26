@@ -10,6 +10,8 @@ This motor [URL="https://www.ebay.com/itm/HobbyStar-2820-3542-Brushless-Outrunne
 [url="https://www.ebay.com/itm/HobbyStar-2820-3542-Brushless-Outrunner-Motor-1450KV-RC-Aircraft-Plane/183972771281"][img]https://i.ibb.co/9ZmL54q/Screenshot-2020-12-19-105957.jpg[/img][/url] 
 ![](https://i.ibb.co/9ZmL54q/Screenshot-2020-12-19-105957.jpg)
 [cat](https://www.ebay.com/itm/HobbyStar-2820-3542-Brushless-Outrunner-Motor-1450KV-RC-Aircraft-Plane/183972771281)
+[![](https://i.ibb.co/9ZmL54q/Screenshot-2020-12-19-105957.jpg)
+](https://www.ebay.com/itm/HobbyStar-2820-3542-Brushless-Outrunner-Motor-1450KV-RC-Aircraft-Plane/183972771281)
 works pretty good, the big downside is the 5mm shaft. so you need a 5mm pinion. 
 Holmes Hobbies, and Team Brood both have a wide variety of outrunners with 1/8th pinion shafts but they cost quite a bit more too.
 
