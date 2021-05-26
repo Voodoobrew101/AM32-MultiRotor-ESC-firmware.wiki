@@ -32,5 +32,29 @@ First go to https://www.mediafire.com/folder/dx6kfaasyo24l/BLHeliSuite to downlo
 Learning to use an Arduino is fun and challenging. I highly recommend using Arduino IDE to get your feet wet in the programming world.
 Here is a link to the BLHheli 1wire code that you can upload to your Arduino [AM32pin3Link.ino](https://drive.google.com/file/d/1mNtyFT8vCCuluOSboFM-9JDNLDlwlLS8/view?usp=sharing)
 
+## Using the Arduino PC Link with AM32 config Tool
 
+You must use version 1.67 of The [Multi ESC Config tool ](https://drive.google.com/file/d/1o5XP8kSecdH3bPRClUwI7150Od7UdhkG/view)
+
+Connect your programed Arduino PC Link to your PC's USB port. 
+
+Connect your ESC to your Arduino PC Link using PWM on the ESC to pin D3 on the Arduino and ground to ground.
+
+Connect your battery or power supply to the main ESC power terminals.
+
+Open the ESC Config Tool. 
+
+1) Check Direct Connect when using an Arduino PC Link (not when using a flight controller interface)
+
+2) Select your Arduino Port
+
+3) Click the Connect Button
+
+4) Read the ESC settings using the M1 button
+
+now you can adjust your settings, change tabs and upload new firmware, or load default eeprom settings
+
+5) When your done save your settings.
+
+To double check that your settings were applied, close the connection then re-connect and hit M1 again.
 
