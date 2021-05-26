@@ -2,14 +2,13 @@ Updated: Jan/08/2021
 
 Here is a video I made you can watch too, it also talks about using a flight controller to update and configure the firmware. It is where you would set your motor KV and change the startup power.
 [url=https://youtu.be/KIPSlTjpdak][img]https://i.ibb.co/7RW41HB/Screenshot-2021-01-07-141654.jpg[/img][/url]
+[![](https://i.ibb.co/7RW41HB/Screenshot-2021-01-07-141654.jpg)
+](https://youtu.be/KIPSlTjpdak)
 Basically you can skip some of the more complicated things and do it all with just the STM32CubeProgrammer  with 4wires, and the flight controller using the receiver plug and a battery.
 
 I am basically copying these instructions from my PDF file I shared earlier in a few places. I will try to keep this post updated but if not all the files in my [URL="https://drive.google.com/file/d/10WU0l3jMh2M_e2V4BpaRpnv5p1iGxX1n/view?usp=sharing"]google drive[/URL] will be the most recent.
 
-This motor [URL="https://www.ebay.com/itm/HobbyStar-2820-3542-Brushless-Outrunner-Motor-1450KV-RC-Aircraft-Plane/183972771281"]HobbyStar 2820 (3542) Brushless Outrunner Motor 1450KV[/URL] 
-[url="https://www.ebay.com/itm/HobbyStar-2820-3542-Brushless-Outrunner-Motor-1450KV-RC-Aircraft-Plane/183972771281"][img]https://i.ibb.co/9ZmL54q/Screenshot-2020-12-19-105957.jpg[/img][/url] 
-![](https://i.ibb.co/9ZmL54q/Screenshot-2020-12-19-105957.jpg)
-[cat](https://www.ebay.com/itm/HobbyStar-2820-3542-Brushless-Outrunner-Motor-1450KV-RC-Aircraft-Plane/183972771281)
+This motor [HobbyStar 2820 (3542) Brushless Outrunner Motor 1450KV](https://www.ebay.com/itm/HobbyStar-2820-3542-Brushless-Outrunner-Motor-1450KV-RC-Aircraft-Plane/183972771281)
 [![](https://i.ibb.co/9ZmL54q/Screenshot-2020-12-19-105957.jpg)
 ](https://www.ebay.com/itm/HobbyStar-2820-3542-Brushless-Outrunner-Motor-1450KV-RC-Aircraft-Plane/183972771281)
 works pretty good, the big downside is the 5mm shaft. so you need a 5mm pinion. 
