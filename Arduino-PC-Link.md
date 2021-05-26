@@ -13,7 +13,7 @@ Method 1 is probably the easiest way
 
 ## Method 1 using BLHeli32 software
 
-First go to https://www.mediafire.com/folder/dx6kfaasyo24l/BLHeliSuite to download the BLHeliSuite software for your OS and then install it.
+First go to https://www.mediafire.com/folder/dx6kfaasyo24l/BLHeliSuite to download the **BLHeliSuite **software for your OS and then install it.
 
 1) After installation is complete open the BLHeliSuite software and navigate to the Tab labeled "Make interfaces"
 
