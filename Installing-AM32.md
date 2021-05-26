@@ -1,4 +1,4 @@
-Updated: Jan/08/2021
+Updated: May/26/2021
 
 Here is a video I made you can watch too, it also talks about using a flight controller to update and configure the firmware. It is where you would set your motor KV and change the startup power.
 
