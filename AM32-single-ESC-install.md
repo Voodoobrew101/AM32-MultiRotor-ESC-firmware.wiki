@@ -39,8 +39,6 @@ Solder wires 26g to:
 
 ![#000000](https://via.placeholder.com/15/000000/000000?text=+)- (GND, main negative power in for ESC).
 
-
-
 Also Solder larger Battery wires (14g to 18g) to:
 
 ![#ff0000](https://via.placeholder.com/15/ff0000/000000?text=+)+ (POS, main positive power in for ESC) and
@@ -49,7 +47,7 @@ Also Solder larger Battery wires (14g to 18g) to:
 
 and attach a battery plug.
 
-Attach 3 wires the the motor terminals on the opposite side and add plugs as well.
+Attach a motor wire to each of the 3 motor terminals on the opposite side and add plugs as well.
 
 Your esc should look something like this (I have also installed an optional 2 pin JST RCY plug for a direct power servo)
 
@@ -66,7 +64,7 @@ You may see images of the older version of this software [STM32 ST-LINK utility]
 
 I think you need to register or something to download the software, but it's free, no credit card, just an annoyance.
 
-***
+## Step 4: Download the Firmware
 
 There are 3 pieces of firmware to upload to the ESC
 
@@ -74,9 +72,9 @@ There are 3 pieces of firmware to upload to the ESC
 * **The Firmware:** Download the appropriate firmware for your ESC [Firmware Downloads](https://github.com/AlkaMotors/AM32-MultiRotor-ESC-firmware/releases/)
 * **The eeprom:** which stores your settings [The eeprom binary is located here](https://github.com/AlkaMotors/AM32-MultiRotor-ESC-firmware/blob/master/eeprom_version_1_7c00.bin)
 
-Alternatively you can download a full firmware file from [Voodoobrew's google drive](https://drive.google.com/drive/folders/1ggvkWlLNjDMoB1ryCYy4fE_xQ2l5m2cL?usp=sharing), these file end with _FULL ( i.e. WRAITH32_CRAWLER_FULL.bin )  
+Alternatively if you are using a wraith32 esc for a RC crawler you can download a full firmware file from [Voodoobrew's google drive](https://drive.google.com/drive/folders/1ggvkWlLNjDMoB1ryCYy4fE_xQ2l5m2cL?usp=sharing), these file end with _FULL ( i.e. WRAITH32_CRAWLER_FULL.bin ) and they include all 3 of the previous files. 
 
-## Step 4: Connect ST-programmer
+## Step 5: Connect ST-programmer
 
 Relatively straight forward, make sure you have your wires in the right locations.
 
@@ -96,7 +94,7 @@ Relatively straight forward, make sure you have your wires in the right location
 
 Plug the USB on the ST-Link into the Computer
 
-## Step 5: STM32CubeProgrammer
+## Step 6: STM32CubeProgrammer
 
 With your ESC and ST-Link connected, open STM32CubeProgrammer and click the green connect button in the upper right corner.
 
@@ -130,17 +128,22 @@ Info: if you have already uploaded a full file you can upload a part file at 0x0
 ![](https://i.ibb.co/0mJwzzL/cube2.jpg)
 ](https://ibb.co/172S44N)
 
-## Step 6: Optional Testing
+## Step 7: Optional Testing
 
 This probably shouldn’t be optional, but I don’t feel like explaining how to connect all your receivers, motors and batteries to the breadboard. I mean really if you made it this far, consider your self a pro! You can do this!
 
-## Step 7: Unsolder and Resolder
+## Step 8: Unsoldering
 
-Unsolder all these wires and pins
+We will no longer need the 
+![#ffff00](https://via.placeholder.com/15/ffff00/000000?text=+)SWD (SWDIO) and  
+
+![#66cc66](https://via.placeholder.com/15/66cc66/000000?text=+)SWC (SWCLK) Wires
+
+So you can now remove them.
 
 As usual you need to solder the positive and negative battery leads on the 2 tab side.
 
-The motor wires go to the 3 tab side (if the motor is going the wrong direction swap any 2 of these wires)
+
 
 This esc was not designed to power a servo, so only run the ground and PWM to your receiver
 
