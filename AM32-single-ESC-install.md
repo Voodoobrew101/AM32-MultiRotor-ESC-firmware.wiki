@@ -9,7 +9,8 @@ Updated: May/26/2021
 * Windows 10 computer
 
 Optional supplies 
-–a magnifying glass, or a good zoom app for your phone camera, I use open camera (for android) because it doesn’t fall asleep.
+*a magnifying glass, or a good zoom app for your phone camera, I use open camera (for android) because it doesn’t fall asleep.
+*[Dupont Crimpers and Plugs](https://smile.amazon.com/QLOUNI-Crimping-Housing-Connector-Assortment/dp/B07DZB8NDW/ref=sr_1_12?dchild=1&keywords=dupont+crimper+plug&qid=1622790435&sr=8-12)
 
 [
 ![](https://i.ibb.co/q9tZjhj/Wraith32-35c.jpg)
@@ -18,10 +19,10 @@ Optional supplies
 ![](https://i.ibb.co/V9h1pfK/ST-link.jpg)
 ](https://ibb.co/pws7rYm)
 
-## Step 2: Soldering- Part1
+## Step 2: Soldering
 We need some tiny wire, I use stranded silicone 26awg wire. 
 
-Solder wires to 
+Solder wires 26g to: 
 
 ![#ff9933](https://via.placeholder.com/15/ff9933/000000?text=+)SWD (SWDIO), 
 
@@ -33,6 +34,15 @@ Solder wires to
 
 ![#000000](https://via.placeholder.com/15/000000/000000?text=+)- (GND, main negative power in for ESC).
 
+
+
+Also Solder larger Battery wires (14g to 18g) to:
+
+![#ff0000](https://via.placeholder.com/15/ff0000/000000?text=+)+ (POS, main positive power in for ESC) and
+
+![#000000](https://via.placeholder.com/15/000000/000000?text=+)- (GND, main negative power in for ESC).
+
+and attach a battery plug.
 [
 ![](https://i.ibb.co/NNJfGZ9/Wraith32-35-A2.jpg)
 ](https://imgbb.com/)
