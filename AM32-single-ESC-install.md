@@ -22,6 +22,9 @@ Optional supplies
 ](https://ibb.co/pws7rYm)
 
 ## Step 2: Soldering
+
+[[https://github.com/Voodoobrew101/Media/blob/main/Wraith32-35A.png|alt=Wraith32]]
+
 We need some tiny wire, I use stranded silicone 26awg wire. 
 
 Solder wires 26g to: 
@@ -48,23 +51,15 @@ and attach a battery plug.
 
 Attach 3 wires the the motor terminals on the opposite side and add plugs as well.
 
-Your esc should look something like this, I have also installed a 2 pin JST RCY plug for a direct power servo.
+Your esc should look something like this (I have also installed an optional 2 pin JST RCY plug for a direct power servo)
 
 ![](https://i.ibb.co/513HT9F/20210604-001741a.jpg)
 
 Note how the ST-link in this picture has the terminals in a different order, Make sure you use the proper order for your device. 
 
-![](https://i.ibb.co/0q238Ck/Wraith32-35-A.png)
 
-![](https://i.ibb.co/xGD1d07/Wraith32-35-A.png)
 
-https://i.ibb.co/xGD1d07/Wraith32-35-A.png
 
-[[https://github.com/Voodoobrew101/Media/blob/main/Wraith32-35A.png|alt=octocat]]
-
-png^
-
-![](https://i.ibb.co/NNJfGZ9/Wraith32-35-A2.jpg)
 
 
 Plug the Wires into the breadboard, make sure they all have different numbers (same numbers are connected to each other).
@@ -159,3 +154,5 @@ That’s about it…
 [
 ![](https://i.ibb.co/wWnTmkD/20201006-000622-1.jpg)
 ](https://ibb.co/k8LpC7Y)
+
+![](https://i.ibb.co/NNJfGZ9/Wraith32-35-A2.jpg)
