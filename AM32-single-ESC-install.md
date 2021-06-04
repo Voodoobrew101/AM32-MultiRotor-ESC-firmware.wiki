@@ -1,41 +1,15 @@
 Updated: May/26/2021
 
-Here is a video I made you can watch too, it also talks about using a flight controller to update and configure the firmware. It is where you would set your motor KV and change the startup power.
-
-[
-![](https://i.ibb.co/7RW41HB/Screenshot-2021-01-07-141654.jpg)
-](https://youtu.be/KIPSlTjpdak)
-
-Basically you can skip some of the more complicated things and do it all with just the STM32CubeProgrammer  with 4wires, and the flight controller using the receiver plug and a battery.
-
-I am basically copying these instructions from my PDF file I shared earlier in a few places. I will try to keep this post updated but if not all the files in my [google drive]("https://drive.google.com/file/d/10WU0l3jMh2M_e2V4BpaRpnv5p1iGxX1n/view?usp=sharing") will be the most recent.
-
-This motor [HobbyStar 2820 (3542) Brushless Outrunner Motor 1450KV]("https://www.ebay.com/itm/HobbyStar-2820-3542-Brushless-Outrunner-Motor-1450KV-RC-Aircraft-Plane/183972771281") 
-
-[
-![](https://i.ibb.co/9ZmL54q/Screenshot-2020-12-19-105957.jpg)
-]("https://www.ebay.com/itm/HobbyStar-2820-3542-Brushless-Outrunner-Motor-1450KV-RC-Aircraft-Plane/183972771281") 
-
-works pretty good, the big downside is the 5mm shaft. so you need a 5mm pinion. 
-Holmes Hobbies, and Team Brood both have a wide variety of outrunners with 1/8th pinion shafts but they cost quite a bit more too.
-
-
-# How to program a Airbot wraith32 35A v1 ESC to run the Holmes Hobbies Revolver 1400kv or 1000kv silently.
-
-First off a huge credit goes out to AlkaM from https://www.rcgroups.com/forums/member.php?u=696658 who Designed this firmware, and continues to update and improve it. I am actually older firmware here because I can’t figure the new stuff out yet.
-
-Also Thank You to those who posted in his forums who have preceded me: MadMax, MGeo, possibly others…
-
-The main purpose of this tutorial is to run a Holmes Hobbies Revolver with out all that noise. Other outrunner motors will probably work fine as well. I have only tested this with the 1400kv stubby revolver, and I have heard the 1800kv or higher will suffer in performance. I don’t know why, something to do with loosing torque.
-
-The firmware I am using at the time of writing this does not have the greatest drag brake. I think its just a setting I need to find but… I haven’t found it yet… I’m hoping some one else will make me a nice firmware.bin file I had a different esc earlier that preformed better from a different version of the same opensource firmware and it ran great IMO.
-
-I will not be covering compiling the firmware in depth, but I am using AlkaM’s firmware from here https://github.com/AlkaMotors/AM32-MultiRotor-ESC-firmware and the target used for the wraith is MP6531. When you import it into STM32CubeIDE the project is called F051_II_bi_dir. That’s the quick version… That’s all you get…
-
-Note, I have only tested this with the Airbot wraith32 35A v1, the Airbot wraith32 35A v1 and the 50A Airbot wraith32 Plus.
 ## Step 1: Gather your supplies
-You’re going to need a table… and an esc (probably this specific ESC), and a ST-link v2 programmer with jumper wires, a BEC or BUCK converter (to power the servo and reciever), a prototyping breadboard, soldering Iron with a small tip, wires, non acid flux, and a Windows 10 computer.
-Recommended optional supplies –a magnifying glass, or a good zoom for your camera (because this crap is tiny!) I use open camera (for android) because it doesn’t fall asleep.
+* You’re going to need a [compatible ESC](https://github.com/AlkaMotors/AM32-MultiRotor-ESC-firmware/wiki/List-of-Supported-Hardware) (I am using am Airbot Wraith32)
+* ST-link v2 programmer with jumper wires
+* soldering Iron with a small tip 
+* wires
+* non acid flux
+* Windows 10 computer
+
+Optional supplies 
+–a magnifying glass, or a good zoom app for your phone camera, I use open camera (for android) because it doesn’t fall asleep.
 
 [
 ![](https://i.ibb.co/q9tZjhj/Wraith32-35c.jpg)
@@ -45,7 +19,9 @@ Recommended optional supplies –a magnifying glass, or a good zoom for your cam
 ](https://ibb.co/pws7rYm)
 
 ## Step 2: Soldering- Part1
-We need some tiny wire, I use stranded silicone 26awg wire. Solder wires to 
+We need some tiny wire, I use stranded silicone 26awg wire. 
+
+Solder wires to 
 
 ![#ff9933](https://via.placeholder.com/15/ff9933/000000?text=+)SWD (SWDIO), 
 
