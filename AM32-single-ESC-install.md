@@ -56,6 +56,12 @@ Note how the ST-link in this picture has the terminals in a different order, Mak
 
 ![](https://i.ibb.co/0q238Ck/Wraith32-35-A.png)
 
+![](https://i.ibb.co/xGD1d07/Wraith32-35-A.png)
+
+https://i.ibb.co/xGD1d07/Wraith32-35-A.png
+
+[[https://github.com/Voodoobrew101/Media/blob/main/Wraith32-35A.png|alt=octocat]]
+
 png^
 
 ![](https://i.ibb.co/NNJfGZ9/Wraith32-35-A2.jpg)
