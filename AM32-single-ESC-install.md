@@ -23,7 +23,7 @@ Optional supplies
 
 ## Step 2: Soldering
 
-[[https://github.com/Voodoobrew101/Media/blob/main/Wraith32-35A.png|alt=Wraith32]]
+[[https://github.com/Voodoobrew101/Media/blob/main/Wraith32-35A.png|alt=wraith32]]
 
 We need some tiny wire, I use stranded silicone 26awg wire. 
 
