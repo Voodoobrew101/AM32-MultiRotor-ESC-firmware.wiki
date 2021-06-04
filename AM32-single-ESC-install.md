@@ -57,49 +57,53 @@ Your esc should look something like this (I have also installed an optional 2 pi
 
 Note how the ST-link in this picture has the terminals in a different order, Make sure you use the proper order for your device. 
 
-
-
-
-
-
-Plug the Wires into the breadboard, make sure they all have different numbers (same numbers are connected to each other).
-Tip: solder short solid wires to the main inputs and outputs to hold the esc to the breadboard. Note I have PWM and +(POS) in different rows. Same for the middle power out wire to the motor (not shown). Also those 2 red and blue wires touching and the white one behind them are no longer used, so ignore them. 
-Tip: Run Jumper wires to a location on the breadboard that matches the order on your ST-link.
-Note to self: consider updating this picture.
-
-[
-![](https://i.ibb.co/5sV4g3B/Screenshot-2020-12-19-104705.jpg)
-](https://imgbb.com/)
-
 ## Step 3: Download and install Software
 
-STM32CubeProgrammer
-     We need this to disable write protection on the Option bytes, and to load the firmware. https://www.st.com/en/development-tools/stm32cubeprog.html#get-software
+[STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html#get-software)
+We need this to disable write protection on the Option bytes, and to load the firmware. 
 
-I think you need to register or something, but it's free, no credit card, just an annoyance.[/INDENT]
+You may see images of the older version of this software [STM32 ST-LINK utility](https://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-programmers/stsw-link004.html) Either software will work about the same, mustly the difference is the user interface.
+
+I think you need to register or something to download the software, but it's free, no credit card, just an annoyance.
+
+***
+
+Use the [List of Supported Hardware](https://github.com/AlkaMotors/AM32-MultiRotor-ESC-firmware/wiki/List-of-Supported-Hardware) To determine Which bootloader is right for your esc.
+
+Download the appropriate bootloader for your esc. [Bootloader Downloads](https://github.com/AlkaMotors/AM32_Bootloader_F051/releases)
+
+
+***
+
+Download the appropriate firmware for your ESC [Firmware Downloads](https://github.com/AlkaMotors/AM32-MultiRotor-ESC-firmware/releases/)
+
+***
+
+The eeprom stores your settings [The eeprom binary is located here](https://github.com/AlkaMotors/AM32-MultiRotor-ESC-firmware/blob/master/eeprom_version_1_7c00.bin)
 
 ## Step 4: Connect ST-programmer
 
-Relatively straight forward, make sure you got your wires in the right locations.
-4 wires connect to the ST-Link, 
+Relatively straight forward, make sure you have your wires in the right locations.
 
-![#ff9933](https://via.placeholder.com/15/ff9933/000000?text=+)SWD (SWDIO), 
+3 wires connect the ESC to the ST-Link
 
-![#66cc66](https://via.placeholder.com/15/66cc66/000000?text=+)SWC (SWCLK), 
+![#ffff00](https://via.placeholder.com/15/ffff00/000000?text=+)SWD (SWDIO), 
+
+![#66cc66](https://via.placeholder.com/15/66cc66/000000?text=+)SWC (SWCLK) and 
+
+![#000000](https://via.placeholder.com/15/000000/000000?text=+)- (GND).
+
+2 wires connect the battery to the ESC
 
 ![#ff0000](https://via.placeholder.com/15/ff0000/000000?text=+)+ (POS, 5.0v) and
 
 ![#000000](https://via.placeholder.com/15/000000/000000?text=+)- (GND).
 
-I generally use 5.0v for power, I had issues with 3.3v
-
-Check your wires again, seriously, just do it! Especially the power wire.
-
-Connect the ST-Link to your computer.
+Plug the USB on the ST-Link into the Computer
 
 ## Step 5: STM32CubeProgrammer
 
-With your ESC and ST-Link connected open STM32CubeProgrammer and click the green connect button in the upper right corner.
+With your ESC and ST-Link connected, open STM32CubeProgrammer and click the green connect button in the upper right corner.
 
 1.Click on OB (Option bytes)
 
@@ -156,3 +160,7 @@ That’s about it…
 ](https://ibb.co/k8LpC7Y)
 
 ![](https://i.ibb.co/NNJfGZ9/Wraith32-35-A2.jpg)
+
+[
+![](https://i.ibb.co/5sV4g3B/Screenshot-2020-12-19-104705.jpg)
+](https://imgbb.com/)
