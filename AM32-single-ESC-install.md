@@ -68,18 +68,13 @@ I think you need to register or something to download the software, but it's fre
 
 ***
 
-Use the [List of Supported Hardware](https://github.com/AlkaMotors/AM32-MultiRotor-ESC-firmware/wiki/List-of-Supported-Hardware) To determine Which bootloader is right for your esc.
+There are 3 pieces of firmware to upload to the ESC
 
-Download the appropriate bootloader for your esc. [Bootloader Downloads](https://github.com/AlkaMotors/AM32_Bootloader_F051/releases)
+* **The bootloader:** Use the [List of Supported Hardware](https://github.com/AlkaMotors/AM32-MultiRotor-ESC-firmware/wiki/List-of-Supported-Hardware) To determine Which bootloader is right for your esc. Download the appropriate bootloader for your esc. [Bootloader Downloads](https://github.com/AlkaMotors/AM32_Bootloader_F051/releases)
+* **The Firmware:** Download the appropriate firmware for your ESC [Firmware Downloads](https://github.com/AlkaMotors/AM32-MultiRotor-ESC-firmware/releases/)
+* **The eeprom:** which stores your settings [The eeprom binary is located here](https://github.com/AlkaMotors/AM32-MultiRotor-ESC-firmware/blob/master/eeprom_version_1_7c00.bin)
 
-
-***
-
-Download the appropriate firmware for your ESC [Firmware Downloads](https://github.com/AlkaMotors/AM32-MultiRotor-ESC-firmware/releases/)
-
-***
-
-The eeprom stores your settings [The eeprom binary is located here](https://github.com/AlkaMotors/AM32-MultiRotor-ESC-firmware/blob/master/eeprom_version_1_7c00.bin)
+Alternatively you can download a full firmware file from [Voodoobrew's google drive](https://drive.google.com/drive/folders/1ggvkWlLNjDMoB1ryCYy4fE_xQ2l5m2cL?usp=sharing), these file end with _FULL ( i.e. WRAITH32_CRAWLER_FULL.bin )  
 
 ## Step 4: Connect ST-programmer
 
