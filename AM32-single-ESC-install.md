@@ -157,7 +157,7 @@ Connect all this to your RC car
 
 That’s about it…
 
-### If everthing went acording to plan, you should end up with something that looks like this.
+# If everything went according to plan, you should end up with something that looks like this.
 
 [
 ![](https://i.ibb.co/wWnTmkD/20201006-000622-1.jpg)
