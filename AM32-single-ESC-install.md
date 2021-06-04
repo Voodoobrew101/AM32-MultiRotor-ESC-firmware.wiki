@@ -26,7 +26,7 @@ We need some tiny wire, I use stranded silicone 26awg wire.
 
 Solder wires 26g to: 
 
-![#ff9933](https://via.placeholder.com/15/ff9933/000000?text=+)SWD (SWDIO), 
+![#ffff00](https://via.placeholder.com/15/ffff00/000000?text=+)SWD (SWDIO), 
 
 ![#66cc66](https://via.placeholder.com/15/66cc66/000000?text=+)SWC (SWCLK), 
 
@@ -53,6 +53,8 @@ Your esc should look something like this, I have also installed a 2 pin JST RCY 
 ![](https://i.ibb.co/513HT9F/20210604-001741a.jpg)
 
 Note how the ST-link in this picture has the terminals in a different order, Make sure you use the proper order for your device. 
+
+![](https://i.ibb.co/0q238Ck/Wraith32-35-A.png)
 
 [
 ![](https://i.ibb.co/NNJfGZ9/Wraith32-35-A2.jpg)
