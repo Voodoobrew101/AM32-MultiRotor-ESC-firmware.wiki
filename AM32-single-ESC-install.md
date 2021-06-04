@@ -56,9 +56,10 @@ Note how the ST-link in this picture has the terminals in a different order, Mak
 
 ![](https://i.ibb.co/0q238Ck/Wraith32-35-A.png)
 
-[
+png^
+
 ![](https://i.ibb.co/NNJfGZ9/Wraith32-35-A2.jpg)
-](https://imgbb.com/)
+
 
 Plug the Wires into the breadboard, make sure they all have different numbers (same numbers are connected to each other).
 Tip: solder short solid wires to the main inputs and outputs to hold the esc to the breadboard. Note I have PWM and +(POS) in different rows. Same for the middle power out wire to the motor (not shown). Also those 2 red and blue wires touching and the white one behind them are no longer used, so ignore them. 
