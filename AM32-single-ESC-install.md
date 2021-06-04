@@ -1,16 +1,18 @@
 Updated: May/26/2021
 
+These instruction are designed with a single esc for RC crawlers in mind, but the steps are basically the same for quadcopter use. For a 4in1 ESC you will need to connect and program each of the 4 ESC's individually.
+
 ## Step 1: Gather your supplies
 * You’re going to need a [compatible ESC](https://github.com/AlkaMotors/AM32-MultiRotor-ESC-firmware/wiki/List-of-Supported-Hardware) (I am using am Airbot Wraith32)
 * ST-link v2 programmer with jumper wires
 * soldering Iron with a small tip 
 * wires
 * non acid flux
-* Windows 10 computer
+* computer (I use Windows 10, but it can be done on Linux as well, possibly on a Mac to but I am not sure)
 
 Optional supplies 
-*a magnifying glass, or a good zoom app for your phone camera, I use open camera (for android) because it doesn’t fall asleep.
-*[Dupont Crimpers and Plugs](https://smile.amazon.com/QLOUNI-Crimping-Housing-Connector-Assortment/dp/B07DZB8NDW/ref=sr_1_12?dchild=1&keywords=dupont+crimper+plug&qid=1622790435&sr=8-12)
+* a magnifying glass, or a good zoom app for your phone camera, I use open camera (for android) because it doesn’t fall asleep.
+* [Dupont Crimpers and Plugs](https://smile.amazon.com/QLOUNI-Crimping-Housing-Connector-Assortment/dp/B07DZB8NDW/ref=sr_1_12?dchild=1&keywords=dupont+crimper+plug&qid=1622790435&sr=8-12)
 
 [
 ![](https://i.ibb.co/q9tZjhj/Wraith32-35c.jpg)
@@ -43,6 +45,15 @@ Also Solder larger Battery wires (14g to 18g) to:
 ![#000000](https://via.placeholder.com/15/000000/000000?text=+)- (GND, main negative power in for ESC).
 
 and attach a battery plug.
+
+Attach 3 wires the the motor terminals on the opposite side and add plugs as well.
+
+Your esc should look something like this, I have also installed a 2 pin JST RCY plug for a direct power servo.
+
+![](https://i.ibb.co/513HT9F/20210604-001741a.jpg)
+
+Note how the ST-link in this picture has the terminals in a different order, Make sure you use the proper order for your device. 
+
 [
 ![](https://i.ibb.co/NNJfGZ9/Wraith32-35-A2.jpg)
 ](https://imgbb.com/)
