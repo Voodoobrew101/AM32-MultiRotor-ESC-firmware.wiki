@@ -1,4 +1,4 @@
-Updated: May/26/2021
+Updated: June/04/2021
 
 These instruction are designed with a single esc for RC crawlers in mind, but the steps are basically the same for quadcopter use. For a 4in1 ESC you will need to connect and program each of the 4 ESC's individually.
 
@@ -130,11 +130,11 @@ With your ESC and ST-Link connected, open STM32CubeProgrammer and click the gree
 
 10. Click Start Programming to upload the file.
 
-[
-![](https://i.ibb.co/Tk3yTqW/cube2a.jpg)
-]
 
-Repeat the above steps for each file, uploading it the the appropriate destination address in step 7
+![](https://i.ibb.co/Tk3yTqW/cube2a.jpg)
+
+
+Repeat the above steps for each file, uploading it the the appropriate destination address in part 7.
 
 
 # Step 7: Testing
